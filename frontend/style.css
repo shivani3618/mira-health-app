@@ -1,0 +1,29 @@
+Set-Content style.css @"
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #f0f4f8; color: #1a202c; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 16px 32px; background: #1a56db; color: white; }
+header h1 { font-size: 20px; font-weight: 600; }
+header button { background: white; color: #1a56db; border: none; padding: 8px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+main { padding: 24px 32px; }
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; }
+thead { background: #1a56db; color: white; }
+th, td { padding: 12px 14px; text-align: left; font-size: 14px; }
+tbody tr:nth-child(even) { background: #f8fafc; }
+tbody tr:hover { background: #ebf5ff; }
+td.remarks { max-width: 260px; font-size: 12px; color: #555; }
+#modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: flex; align-items: center; justify-content: center; z-index: 100; }
+#modal-overlay.hidden { display: none; }
+#modal { background: white; border-radius: 12px; padding: 28px; width: 440px; max-width: 95vw; display: flex; flex-direction: column; gap: 14px; }
+#modal h2 { font-size: 18px; font-weight: 600; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 500; }
+input { padding: 9px 12px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 14px; outline: none; }
+input:focus { border-color: #1a56db; }
+#modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 4px; }
+#modal-actions button { padding: 9px 20px; border-radius: 6px; border: none; cursor: pointer; font-size: 14px; }
+#modal-actions button:first-child { background: #e2e8f0; }
+#btn-save { background: #1a56db; color: white; font-weight: 600; }
+#error-box { background: #fff5f5; border: 1px solid #fed7d7; border-radius: 6px; padding: 10px 14px; font-size: 13px; color: #c53030; }
+#error-box.hidden { display: none; }
+.btn-edit { background: #ebf8ff; color: #2b6cb0; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 12px; margin-right: 4px; }
+.btn-delete { background: #fff5f5; color: #c53030; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+"@ -Encoding UTF8
